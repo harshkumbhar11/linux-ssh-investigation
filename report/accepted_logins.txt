@@ -1,0 +1,6 @@
+Nov 28 08:41:38 labhost sshd[1089]: Accepted password for alice from 192.0.2.10 port 47055 ssh2
+Nov 28 09:40:07 labhost sshd[1005]: Accepted publickey for bob from 192.0.2.77 port 40819 ssh2: RSA SHA256:AbCdEf1234LabKeyFingerprintbob
+Nov 28 10:47:06 labhost sshd[1021]: Accepted publickey for carol from 192.0.2.88 port 62174 ssh2: RSA SHA256:AbCdEf1234LabKeyFingerprintcarol
+Nov 28 14:01:05 labhost sshd[1028]: Accepted publickey for bob from 192.0.2.77 port 47164 ssh2: RSA SHA256:AbCdEf1234LabKeyFingerprintbob
+Nov 28 22:12:45 labhost sshd[1055]: Accepted publickey for carol from 192.0.2.88 port 61295 ssh2: RSA SHA256:AbCdEf1234LabKeyFingerprintcarol
+Nov 30 01:34:03 labhost sshd[1645]: Accepted password for deploy from 198.51.100.23 port 48666 ssh2
